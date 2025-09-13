@@ -3,35 +3,28 @@ layout: ../layouts/AboutLayout.astro
 title: "About"
 ---
 
-AstroPaper is a minimal, accessible and SEO-friendly blog theme built with [Astro](https://astro.build/) and [Tailwind CSS](https://tailwindcss.com/).
+Psyzonic explores the unseen war for the human mind, viewing psychology not as a theory, but as the fundamental architecture of reality. This is not a place for surface-level understanding; it is a deep dive into the substrata of human behavior, where silence is a weapon and every interaction is a calculated deployment.
 
-![Astro Paper](public/astropaper-og.jpg)
+We deconstruct the mechanisms of power, influence, and control. This is a journey from mere observation to architectural dominion over the social landscape.
 
-AstroPaper provides a solid foundation for blogs, or even portfolios\_ with full markdown support, built-in dark mode, and a clean layout that works out-of-the-box.
+## The Arsenal
 
-The blog posts in this theme also serve as guides, docs or example articles\_ making AstroPaper a flexible starting point for your next content-driven site.
+Psyzonic provides a framework for understanding and navigating the complex dynamics of psychological influence:
 
-## Features
+*   **Cognitive Warfare:** Mastering the art of shaping perceptions and beliefs.
+*   **Linguistic Programming:** Transforming conversation into a tool for covert compliance.
+*   **Emotional Alchemy:** Moving beyond raw emotion to strategic emotional manipulation.
+*   **Behavioral Blueprinting:** Profiling and predicting human action with clinical precision.
+*   **Addictive Attachment:** Engineering deep, psychological dependence.
 
-AstroPaper comes with a set of useful features that make content publishing easy and effective:
+## The Path
 
-- SEO-friendly
-- Fast performance
-- Light & dark mode
-- Highly customizable
-- Organizable blog posts
-- Responsive & accessible
-- Static search with [PageFind](https://pagefind.app/)
-- Automatic social image generation
+Progression through the Psyzonic framework is measured in the stripping away of perceptual layers:
 
-and so much more.
+*   **The Observer:** Recognizing the game for the first time.
+*   **The Analyst:** Decoding the patterns and identifying the players.
+*   **The Tactician:** Applying pressure to achieve predictable outcomes.
+*   **The Strategist:** Designing the game and placing the players.
+*   **The Architect:** Rewriting the rules of reality itself.
 
-## Show your support
-
-If you like [AstroPaper](https://github.com/satnaing/astro-paper), consider giving it a star ⭐️.
-
-Found a bug 🐛 or have an improvement ✨ in mind? Feel free to open an [issue](https://github.com/satnaing/astro-paper/issues), submit a [pull request](https://github.com/satnaing/astro-paper/pulls) or start a [discussion](https://github.com/satnaing/astro-paper/discussions).
-
-If you find this theme helpful, you can also [sponsor me on GitHub](https://github.com/sponsors/satnaing) or [buy me a coffee](https://buymeacoffee.com/satnaing) to show your support — every penny counts.
-
-Kyay zuu! 🙏🏼
+This is not a choice. It is a diagnosis.
