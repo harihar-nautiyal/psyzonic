@@ -14,7 +14,6 @@ tags:
   - advanced
 description:
   The continuation of covert scripts designed to engineer psychological addiction and emotional enslavement.
-ogImage: https://user-images.githubusercontent.com/53733092/215771435-25408246-2309-4f8b-a781-1f3d93bdf0ec.png
 ---
 
 The initial protocols prime the target. The following scripts deepen the dependency, weaving a web of psychological debt, competition, and manufactured intimacy. This is the second phase of emotional architecture, where you transition from creating attraction to cementing enslavement.

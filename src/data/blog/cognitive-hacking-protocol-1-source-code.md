@@ -14,7 +14,6 @@ tags:
   - manipulation
 description:
   The first protocol in reverse-engineering the human mind. Learn to move beyond behavior and identify the core beliefs that dictate a person's reality.
-ogImage: https://user-images.githubusercontent.com/53733092/215771435-25408246-2309-4f8b-a781-1f3d93bdf0ec.png
 ---
 
 Most people interact with the output (behavior). You will learn to reverse-engineer the source code (belief). Your goal is not to change what they do. It is to rewrite what they are.

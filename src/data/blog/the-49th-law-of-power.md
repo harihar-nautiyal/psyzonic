@@ -14,7 +14,6 @@ tags:
   - deception
 description:
   Power isn't about having control—it's about making others believe they have it, while you pull the strings. A breakdown of the 49th Law.
-ogImage: https://user-images.githubusercontent.com/53733092/215771435-2540826-2309-4f8b-a781-1f3d93bdf0ec.png
 ---
 
 The 48 Laws are a foundation. They teach you the rules of a game that is already being played. The 49th Law teaches you to become the game itself. It is the art of making them think power is an illusion, then becoming that illusion.

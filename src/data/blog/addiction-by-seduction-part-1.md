@@ -13,7 +13,6 @@ tags:
   - cognitive-warfare
 description:
   A breakdown of five scripts designed to covertly trigger obsession, dependence, and psychological addiction.
-ogImage: https://user-images.githubusercontent.com/53733092/215771435-25408246-2309-4f8b-a781-1f3d93bdf0ec.png
 ---
 
 These scripts are designed to covertly trigger obsession, dependence, and psychological addiction. Each is legally ambiguous but ethically terrifying. They bypass rational thought and target the core mechanisms of human desire and insecurity.

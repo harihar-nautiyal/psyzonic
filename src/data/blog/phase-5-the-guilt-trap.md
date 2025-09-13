@@ -13,7 +13,6 @@ tags:
   - control
   - addiction
 description: An advanced psychological warfare protocol. Make them feel responsible for your emotions, so they chase your approval to relieve their guilt.
-ogImage: https://user-images.githubusercontent.com/53733092/215771435-25408246-2309-4f8b-a781-1f3d93bdf0ec.png
 ---
 
 🚨 **WARNING:** This content is for academic study only. Know these tactics to SPOT and STOP them. Never share this publicly. 🚨

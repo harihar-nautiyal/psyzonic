@@ -7,6 +7,7 @@ import IconWhatsapp from "@/assets/icons/IconWhatsapp.svg";
 import IconFacebook from "@/assets/icons/IconFacebook.svg";
 import IconTelegram from "@/assets/icons/IconTelegram.svg";
 import IconPinterest from "@/assets/icons/IconPinterest.svg";
+import IconInstagram from "@/assets/icons/IconInstagram.svg";
 import { SITE } from "@/config";
 
 interface Social {
@@ -19,21 +20,21 @@ interface Social {
 export const SOCIALS: Social[] = [
   {
     name: "X",
-    href: "https://x.com/username",
+    href: "https://x.com/psyzonic",
     linkTitle: `${SITE.title} on X`,
     icon: IconBrandX,
   },
   {
     name: "Instagram",
-    href: "https://www.linkedin.com/in/username/",
+    href: "https://www.instagram.com/psyzonic/",
     linkTitle: `${SITE.title} on LinkedIn`,
-    icon: IconTelegram,
+    icon: IconInstagram,
   },
   {
-    name: "Mail",
-    href: "mailto:yourmail@gmail.com",
-    linkTitle: `Send an email to ${SITE.title}`,
-    icon: IconMail,
+    name: "Telegram",
+    href: "https://t.me/psyzonic",
+    linkTitle: `${SITE.title} on Telegram`,
+    icon: IconTelegram,
   },
 ] as const;
 

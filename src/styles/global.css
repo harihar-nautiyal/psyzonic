@@ -19,7 +19,7 @@
 html[data-theme="light"] {
   --background: #fdfdfd;
   --foreground: #282728;
-  --accent: #006cac;
+  --accent: hsl(0 73.7% 41.8%);
   --muted: #e6e6e6;
   --border: #ece9e9;
 }

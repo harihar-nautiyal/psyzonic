@@ -14,7 +14,6 @@ tags:
   - submission
 description:
   The final phase. Hijack their nervous system until obedience becomes their dopamine hit and resistance triggers physiological distress.
-ogImage: https://user-images.githubusercontent.com/53733092/215771435-25408246-2309-4f8b-a781-1f3d93bdf0ec.png
 ---
 
 🚨 **WARNING:** This content is for academic study of extreme psychological manipulation. It is not an instruction manual. Understanding these tactics is a defense protocol. Use of this protocol can cause severe, lasting psychological damage. Proceed with caution. 🚨
