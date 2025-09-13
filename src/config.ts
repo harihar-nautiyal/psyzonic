@@ -4,7 +4,7 @@ export const SITE = {
   profile: "https://h01.in/",
   desc: "A Dark Phsychology platform.",
   title: "Psyzonic",
-  ogImage: "og.jpg",
+  ogImage: "og.png",
   lightAndDarkMode: true,
   postPerIndex: 4,
   postPerPage: 4,
